@@ -36,6 +36,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/gurleen1166/leetcode-dsa/tree/main/0257-binary-tree-paths/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -67,6 +68,7 @@
 | ------- | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0208-implement-trie-prefix-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -76,4 +78,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0662-maximum-width-of-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 <!---LeetCode Topics End-->
