@@ -7,6 +7,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/gurleen1166/leetcode-dsa/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/gurleen1166/leetcode-dsa/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/gurleen1166/leetcode-dsa/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -15,6 +16,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/gurleen1166/leetcode-dsa/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/gurleen1166/leetcode-dsa/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/gurleen1166/leetcode-dsa/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -25,6 +27,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/gurleen1166/leetcode-dsa/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/gurleen1166/leetcode-dsa/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/gurleen1166/leetcode-dsa/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -86,4 +89,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0208-implement-trie-prefix-tree/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/gurleen1166/leetcode-dsa/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 <!---LeetCode Topics End-->
