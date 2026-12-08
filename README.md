@@ -69,6 +69,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/gurleen1166/leetcode-dsa/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0455-assign-cookies](https://github.com/gurleen1166/leetcode-dsa/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/gurleen1166/leetcode-dsa/tree/main/0860-lemonade-change/) | Easy |
+| [1710-maximum-units-on-a-truck](https://github.com/gurleen1166/leetcode-dsa/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/gurleen1166/leetcode-dsa/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -108,11 +109,13 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/gurleen1166/leetcode-dsa/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0455-assign-cookies](https://github.com/gurleen1166/leetcode-dsa/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/gurleen1166/leetcode-dsa/tree/main/0860-lemonade-change/) | Easy |
+| [1710-maximum-units-on-a-truck](https://github.com/gurleen1166/leetcode-dsa/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/gurleen1166/leetcode-dsa/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/gurleen1166/leetcode-dsa/tree/main/0455-assign-cookies/) | Easy |
+| [1710-maximum-units-on-a-truck](https://github.com/gurleen1166/leetcode-dsa/tree/main/1710-maximum-units-on-a-truck/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/gurleen1166/leetcode-dsa/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
