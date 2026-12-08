@@ -67,6 +67,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0455-assign-cookies](https://github.com/gurleen1166/leetcode-dsa/tree/main/0455-assign-cookies/) | Easy |
+| [0860-lemonade-change](https://github.com/gurleen1166/leetcode-dsa/tree/main/0860-lemonade-change/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/gurleen1166/leetcode-dsa/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -104,6 +105,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/gurleen1166/leetcode-dsa/tree/main/0455-assign-cookies/) | Easy |
+| [0860-lemonade-change](https://github.com/gurleen1166/leetcode-dsa/tree/main/0860-lemonade-change/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/gurleen1166/leetcode-dsa/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
