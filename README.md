@@ -16,6 +16,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/gurleen1166/leetcode-dsa/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
+| [0200-number-of-islands](https://github.com/gurleen1166/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/gurleen1166/leetcode-dsa/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/gurleen1166/leetcode-dsa/tree/main/0257-binary-tree-paths/) | Easy |
@@ -69,6 +70,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/gurleen1166/leetcode-dsa/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/gurleen1166/leetcode-dsa/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0200-number-of-islands](https://github.com/gurleen1166/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [0455-assign-cookies](https://github.com/gurleen1166/leetcode-dsa/tree/main/0455-assign-cookies/) | Easy |
 | [0860-lemonade-change](https://github.com/gurleen1166/leetcode-dsa/tree/main/0860-lemonade-change/) | Easy |
 | [1710-maximum-units-on-a-truck](https://github.com/gurleen1166/leetcode-dsa/tree/main/1710-maximum-units-on-a-truck/) | Easy |
@@ -87,6 +89,7 @@
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/gurleen1166/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0841-keys-and-rooms](https://github.com/gurleen1166/leetcode-dsa/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/gurleen1166/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -132,10 +135,15 @@
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/gurleen1166/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/gurleen1166/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0841-keys-and-rooms](https://github.com/gurleen1166/leetcode-dsa/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/gurleen1166/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/gurleen1166/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
