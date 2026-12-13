@@ -21,6 +21,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0257-binary-tree-paths](https://github.com/gurleen1166/leetcode-dsa/tree/main/0257-binary-tree-paths/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0547-number-of-provinces](https://github.com/gurleen1166/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0841-keys-and-rooms](https://github.com/gurleen1166/leetcode-dsa/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/gurleen1166/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -90,6 +91,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/gurleen1166/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
+| [0547-number-of-provinces](https://github.com/gurleen1166/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0662-maximum-width-of-binary-tree](https://github.com/gurleen1166/leetcode-dsa/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0841-keys-and-rooms](https://github.com/gurleen1166/leetcode-dsa/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/gurleen1166/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
@@ -136,10 +138,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/gurleen1166/leetcode-dsa/tree/main/0200-number-of-islands/) | Medium |
+| [0547-number-of-provinces](https://github.com/gurleen1166/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/gurleen1166/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0547-number-of-provinces](https://github.com/gurleen1166/leetcode-dsa/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/gurleen1166/leetcode-dsa/tree/main/0841-keys-and-rooms/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/gurleen1166/leetcode-dsa/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Matrix
